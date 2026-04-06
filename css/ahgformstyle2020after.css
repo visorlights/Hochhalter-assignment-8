@@ -1,0 +1,56 @@
+/* CSS */
+ 
+
+
+.speakerinfo input.reqfield{
+	background:#FF9;
+}
+
+#content {
+	margin-left: 4em;
+	margin-right: 4em;
+	margin-bottom: 2em;
+}
+
+div #spkrques label {
+	width: 5em;
+	display: inline-block;
+}
+
+div #presenter  label {
+	width: 15em;
+	display: inline-block;
+}
+
+div #propinfo input{
+	width: 25em
+}
+
+.questionsection {
+	margin-top: 1.5em;
+	margin-bottom: 1.5em;
+}
+
+#instructions {
+	margin-top: 2em;
+	margin-bottom: 2em;
+}
+
+#formstart {
+	font-family:Georgia, "Times New Roman", Times, serif;
+	font-size:200%;
+	font-weight:bold;
+}
+
+.outline3 {
+	font-family:Georgia, "Times New Roman", Times, serif;
+	font-size:150%;
+	font-weight:bold;
+}
+
+.outline4 {
+	font-family:Georgia, "Times New Roman", Times, serif;
+	font-size:120%;
+	font-weight:bold;
+}
+.
